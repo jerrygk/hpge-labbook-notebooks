@@ -1,0 +1,4 @@
+fit,parameters,rho,pivot,rho_at_pivot,sigma_at_pivot,sigma_low_end,sigma_high_end,unit
+"energy calibration, third floor (straight line)","a0, a1",-0.8920121204924465,channel 6126 = 1208 keV,-7.085773417993618e-17,0.013963581047333763,0.026155919325980548,0.035009471411148456,keV
+"energy calibration, basement (quadratic, IAEA-385)","a0, a1, a2",-0.8935437842628177,least uncertain at 595 keV,,0.028195147017820613,0.04335526176612428,0.08447738794318797,keV
+"efficiency curve (power law, IAEA-385)","c0, c1",0.4576462069130971,663 keV,8.975559642272912e-18,0.022721790813673204,0.03685027820372381,0.045135531840118114,relative

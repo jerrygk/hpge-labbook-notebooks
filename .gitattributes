@@ -1,0 +1,5 @@
+data/** -text
+session*/results/** -text
+*.Chn binary
+*.npz binary
+*.npy binary

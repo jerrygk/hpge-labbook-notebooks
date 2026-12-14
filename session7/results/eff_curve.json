@@ -1,0 +1,49 @@
+{
+  "model": "ln eta = sum c_k x^k, x = ln(E / 1000 keV)",
+  "order": 1,
+  "coefficients": [
+    -3.5650842057905856,
+    -0.7935211699117306
+  ],
+  "covariance": [
+    [
+      0.0006530558223177552,
+      0.0003322568694265568
+    ],
+    [
+      0.0003322568694265567,
+      0.0008071196067592418
+    ]
+  ],
+  "chi2": 7.790573169052582,
+  "ndf": 6,
+  "scales": {
+    "Tl-208": {
+      "value": 0.7834837154574086,
+      "fit_error": 0.04841564005131747
+    },
+    "Ac-228": {
+      "value": 0.9778709417982521,
+      "fit_error": 0.06193652078128351
+    },
+    "Pb-214": {
+      "value": 1.0625681718776803,
+      "fit_error": 0.06739464958664709
+    },
+    "Bi-214": {
+      "value": 0.800815976124187,
+      "fit_error": 0.061426998429892105
+    }
+  },
+  "valid_range_keV": [
+    238.6,
+    2614.5
+  ],
+  "mass_kg": 0.0066688,
+  "assumptions": [
+    "IAEA-385 counted pot is Cal Sample 2 (6.6688 g), confirmed 27 Nov 2026",
+    "masses as weighed (sheet net), certificate per dry mass, moisture not measured",
+    "pots properly sealed for every measurement (confirmed 27 Nov 2026); the radon-daughter groups keep a free scale, which tests equilibrium (Pb-214) and measures summing (Bi-214)",
+    "geometry of the IAEA-385 pot; the Norway pots are filled about a third as high"
+  ]
+}

@@ -1,0 +1,2 @@
+pot_radius_cm,pot_height_cm,relative_uncertainty,eps_face_1332,s_eps_face,acceptance_lower_bound,s_acceptance_lower_bound,toy_acceptance_min,toy_acceptance_max,measured_over_axial_min,measured_over_axial_median,measured_over_axial_max,model_eps_face_1332,s_model_eps_face,model_over_factory
+1.75,3.0,0.01,0.13608849876377266,0.002982303317107972,0.16556104968487106,0.006173791260718809,0.23724473259172013,0.34058810782459814,0.4861034366183287,0.5794825199368373,0.6978492119771899,0.19162236642596467,0.0013090346939170006,1.4080717192610797

@@ -1,0 +1,29 @@
+E_keV,case,ratio_Norway1_over_IAEA
+238.632,as given: all pots 2.5 cm,1.0310166833065912
+238.632,"Norway 1 fill 2.3 cm, IAEA-385 2.5 cm",1.0659714925176615
+238.632,"Norway 1 fill 2.4 cm, IAEA-385 2.5 cm",1.0481199027769568
+238.632,"Norway 1 fill 2.6 cm, IAEA-385 2.5 cm",1.01374294818131
+238.632,"Norway 1 fill 2.7 cm, IAEA-385 2.5 cm",0.9974544480772398
+238.632,"bound: Norway 1 at the IAEA-385 density, fill 0.79 cm",1.4207823591512183
+238.632,attenuation of water instead of concrete (C2),1.0333209064099023
+661.657,as given: all pots 2.5 cm,1.0203784535770768
+661.657,"Norway 1 fill 2.3 cm, IAEA-385 2.5 cm",1.0551070518230545
+661.657,"Norway 1 fill 2.4 cm, IAEA-385 2.5 cm",1.0373701961368713
+661.657,"Norway 1 fill 2.6 cm, IAEA-385 2.5 cm",1.0032219321747313
+661.657,"Norway 1 fill 2.7 cm, IAEA-385 2.5 cm",0.9870453389564599
+661.657,"bound: Norway 1 at the IAEA-385 density, fill 0.79 cm",1.4083726530065364
+661.657,attenuation of water instead of concrete (C2),1.0221696995915024
+1332.492,as given: all pots 2.5 cm,1.0145280437280306
+1332.492,"Norway 1 fill 2.3 cm, IAEA-385 2.5 cm",1.049131371387861
+1332.492,"Norway 1 fill 2.4 cm, IAEA-385 2.5 cm",1.0314580572271352
+1332.492,"Norway 1 fill 2.6 cm, IAEA-385 2.5 cm",0.9974363890436487
+1332.492,"Norway 1 fill 2.7 cm, IAEA-385 2.5 cm",0.9813217176452912
+1332.492,"bound: Norway 1 at the IAEA-385 density, fill 0.79 cm",1.4015367335246423
+1332.492,attenuation of water instead of concrete (C2),1.015817235285968
+1460.82,as given: all pots 2.5 cm,1.0138571202763136
+1460.82,"Norway 1 fill 2.3 cm, IAEA-385 2.5 cm",1.0484460425656914
+1460.82,"Norway 1 fill 2.4 cm, IAEA-385 2.5 cm",1.030780035499684
+1460.82,"Norway 1 fill 2.6 cm, IAEA-385 2.5 cm",0.9967729229072004
+1460.82,"Norway 1 fill 2.7 cm, IAEA-385 2.5 cm",0.9806653699010599
+1460.82,"bound: Norway 1 at the IAEA-385 density, fill 0.79 cm",1.400752278381928
+1460.82,attenuation of water instead of concrete (C2),1.0150815536458362

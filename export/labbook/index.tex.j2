@@ -1,0 +1,61 @@
+((*- extends 'latex/index.tex.j2' -*))
+% Layout of the printed session notebooks: A4, no title page, tables and displayed source that break at the margin.
+
+((* block docclass *))
+\documentclass[10pt,a4paper]{article}
+((* endblock docclass *))
+
+((* block packages *))
+((( super() )))
+\ifPDFTeX\else                           % a monospace font that holds the box-drawing characters of printed tables
+\setmonofont{DejaVuSansMono.ttf}[Scale=0.86,BoldFont=DejaVuSansMono-Bold.ttf,ItalicFont=DejaVuSansMono-Oblique.ttf,BoldItalicFont=DejaVuSansMono-BoldOblique.ttf]
+\fi
+\newcounter{none}                       % pandoc writes tables without a caption with this counter
+\usepackage{fvextra}
+\fvset{breaklines=true,breakanywhere=true,fontsize=\footnotesize}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.15}
+% a thin light grey frame around every figure
+\let\nbadjustimage\adjustimage
+\let\nbincludegraphics\includegraphics
+\newcommand{\figureframe}[1]{\begingroup\setlength{\fboxsep}{5pt}\setlength{\fboxrule}{0.6pt}\fcolorbox{black!22}{white}{#1}\endgroup}
+\renewcommand{\adjustimage}[2]{\figureframe{\let\includegraphics\nbincludegraphics\nbadjustimage{#1}{#2}}}
+\renewcommand{\includegraphics}[2][]{\figureframe{\nbincludegraphics[#1]{#2}}}
+% every piece of code stands in a box with a light grey ground: the code extracts of the text and the displays of a change
+\tcbset{codebox/.style={breakable,colback=black!4,colframe=black!45,boxrule=0.5pt,arc=0pt,left=5pt,right=5pt,top=2pt,bottom=2pt,before skip=6pt,after skip=9pt}}
+\AtBeginDocument{\renewenvironment{Shaded}{\begin{tcolorbox}[codebox]}{\end{tcolorbox}}}
+\setcounter{secnumdepth}{0}             % headings carry the session, part and step labels of the notebook itself
+((* endblock packages *))
+
+((* block margins *))
+\geometry{a4paper,left=18mm,right=18mm,top=18mm,bottom=20mm}
+((* endblock margins *))
+
+((* block maketitle *))((* endblock maketitle *))
+
+% every part of a session starts on a new page (cells tagged "new-page")
+((* block any_cell scoped *))
+((*- if 'new-page' in cell.metadata.get('tags', []) *))
+\clearpage
+((*- endif *))
+((( super() )))
+((* endblock any_cell *))
+
+% printed output of a cell: small type, so that a table of 150 characters fits the line
+((* block stream *))
+    \begin{Verbatim}[commandchars=\\\{\},fontsize=\fontsize{6.2}{7.5}\selectfont]
+((( output.text | wrap_text(156) | escape_latex | strip_trailing_newline | ansi2latex )))
+    \end{Verbatim}
+((* endblock stream *))
+
+% a displayed piece of code (the before and after of a correction) in the same box
+((* block data_latex -*))
+((*- if '\\begin{Verbatim}' in output.data['text/latex'] *))
+    \begin{tcolorbox}[codebox]
+    ((( output.data['text/latex'] | strip_files_prefix )))
+    \end{tcolorbox}
+((*- else *))
+    ((( output.data['text/latex'] | strip_files_prefix )))
+((*- endif *))
+((* endblock data_latex *))

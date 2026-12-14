@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+session2/results/s2_ml_models/
+pdf/
